@@ -1,5 +1,37 @@
 # Calendário da Copa 2026
 
+Aplicação desktop em Python para consultar jogos da Copa do Mundo de 2026, com filtros, favoritos, calendário mensal e exportação em CSV/ICS.
+
+> Os dados são locais e podem conter resultados históricos ou placeholders do mata-mata. Consulte a FIFA antes de usar informações oficiais da competição.
+
+## Inicio rapido
+
+### Windows
+
+Execute `abrir_app.bat`.
+
+### Python
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python main.py
+```
+
+## Validar os dados
+
+```bash
+python scripts/validate_data.py
+```
+
+## Exportacoes
+
+- `.csv`: lista de partidas para planilhas;
+- `.ics`: partidas selecionadas para calendarios externos;
+- dados persistidos em `data/`;
+- preferencias e favoritos persistidos localmente.
+
 ## Nome do projeto
 
 **Calendário da Copa 2026**
